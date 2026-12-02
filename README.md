@@ -197,6 +197,10 @@
 - [Knock](https://knockchat.org) ([Source](https://github.com/kaichaosun/knock-chat)) ([@kaichaosun](https://github.com/kaichaosun)): Chat on Nimiq. For friends, family and community - not for spam.
 - [Nimiq Space](https://nimiq.space) ([Source](https://github.com/harlski/nspace)) ([@harlski](https://github.com/harlski)): Social-first multiplayer sandbox, build, create, earn.
 
+#### Earning
+
+- [CediNest](https://cedinest.vercel.app) ([Source](https://github.com/rofyray/cedinest)) ([@rofyray](https://github.com/rofyray)): Save USDT in Aave on Polygon and see every balance, goal and gain in Ghana cedis. Stamp a saving whenever you can, pay a tiny NIM fee, and watch your monthly stamp card fill up.
+
 #### Marketplaces
 
 - ⭐ [SwapSpace](https://swapspace.nimpay.app/) ([@nimiq](https://github.com/nimiq)): Swap NIM and USDT with almost any coin, comparing offers from SwapSpace's exchange partners, right in Nimiq Pay
