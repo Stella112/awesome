@@ -40,6 +40,7 @@
 #### On-chain services
 
 - [AbaPay](https://nim.abapays.com) ([Source](https://github.com/investorphem/AbaPay)) ([@investorphem](https://github.com/investorphem)): Pay bills with NIM: Nigerian airtime, data, electricity, cable TV, exam PINs and bank transfers, plus phone top-ups in 140+ countries.
+- [Ferry](https://ferry-beta.vercel.app) ([Source](https://github.com/Manuel-dev01/ferry)) ([@Manuel-dev01](https://github.com/Manuel-dev01)): Cash out NIM or USDT to banks, mobile money and airtime in 13 countries. Compare offers, approve once, and see the receipt when it lands.
 - [Pigeon](https://pigeon.heylogram.com) ([Source](https://github.com/jakalijey/pigeon)) ([@jakalijey](https://github.com/jakalijey)): Pay anyone on Nimiq by name. Send, request and split NIM with .nim names; every person shows with their Identicon and fake links are blocked.
 - [Ponte](https://tryponte.xyz) ([Source](https://github.com/mrnetwork0001/Ponte)) ([@mrnetwork0001](https://github.com/mrnetwork0001)): Swap, spend and cash out NIM inside Nimiq Pay: Nigerian bills, airtime and data, European eSIMs, gasless NIM ⇄ USDT swaps, QR payments and P2P cash-out. For Nigeria, Europe and in between.
 - [Rewind](https://rewind-rho.vercel.app) ([Source](https://github.com/Harshyadav442277/rewind)) ([@Harshyadav442277](https://github.com/Harshyadav442277)): Refunds for NIM payments. The buyer signs a one-time request in Nimiq Pay, and the payment and refund are both verified on chain. Try it with a 0.01 NIM demo.
