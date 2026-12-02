@@ -250,6 +250,10 @@
 - ⭐ [EVM Mini Wallet](https://evm-mini-wallet.vercel.app) ([Source](https://github.com/Albermonte/evm-mini-wallet)) ([@Albermonte](https://github.com/Albermonte)): Lightweight, mobile-first wallet for sending and receiving tokens across EVM chains
 - [DappRadar](https://dappradar.com): Platform for discovering and tracking decentralized applications across multiple blockchains
 
+#### On-chain services
+
+- [Jumpa](https://usejumpa.com/nimiq) ([Source](https://github.com/official-jumpa/jumpa-web-app)) ([@martinvibes](https://github.com/martinvibes)): Cash out USDT to any Nigerian bank, top up USDT with Naira, and buy airtime and data, or just ask the chat. Gasless, no sign-up, right in Nimiq Pay.
+
 <!-- /automd -->
 
 <!-- automd:file src="./src/exchanges.md" -->

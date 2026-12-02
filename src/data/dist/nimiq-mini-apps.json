@@ -315,6 +315,18 @@
       "slug": "dappradar"
     },
     {
+      "name": "Jumpa",
+      "url": "https://usejumpa.com/nimiq",
+      "type": "evm",
+      "category": "On-chain services",
+      "description": "Cash out USDT to any Nigerian bank, top up USDT with Naira, and buy airtime and data, or just ask the chat. Gasless, no sign-up, right in Nimiq Pay.",
+      "logo": "https://raw.githubusercontent.com/nimiq/awesome/main/src/data/assets/mini-apps/martinvibes-jumpa.svg",
+      "source": "https://github.com/official-jumpa/jumpa-web-app",
+      "developer": "@martinvibes",
+      "featured": false,
+      "slug": "jumpa"
+    },
+    {
       "name": "OpenSea",
       "url": "https://opensea.io",
       "type": "evm",
